@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decordary – Ibrahim | Peinture & Décoration Intérieure</title>
+  <meta name="description" content="Artisan peintre professionnel au Maroc. Peinture et décoration intérieure de qualité." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-d">D</span>ecordary
+      </a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="ar">عر</button>
+        <button class="lang-btn" data-lang="es">ES</button>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#portfolio" data-i18n="nav.portfolio">Réalisations</a></li>
+        <li><a href="#about" data-i18n="nav.about">À propos</a></li>
+        <li><a href="#contact" class="btn-nav" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-tag" data-i18n="hero.tag">Artisan Peintre Professionnel</p>
+      <h1 data-i18n="hero.title">Transformez votre<br/><span>intérieur</span> avec style</h1>
+      <p class="hero-sub" data-i18n="hero.sub">Peinture & décoration intérieure haut de gamme au Maroc.<br/>Qualité, soin et créativité dans chaque projet.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary" data-i18n="hero.cta1">Demander un devis</a>
+        <a href="#portfolio" class="btn btn-outline" data-i18n="hero.cta2">Voir nos travaux</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <span class="stat-num">+200</span>
+        <span class="stat-label" data-i18n="stats.projects">Projets réalisés</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">+10</span>
+        <span class="stat-label" data-i18n="stats.years">Ans d'expérience</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">100%</span>
+        <span class="stat-label" data-i18n="stats.satisfaction">Clients satisfaits</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">24h</span>
+        <span class="stat-label" data-i18n="stats.response">Réponse rapide</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag" data-i18n="services.tag">Ce que je propose</p>
+        <h2 data-i18n="services.title">Mes Services</h2>
+        <p class="section-sub" data-i18n="services.sub">Des prestations sur mesure pour embellir votre espace de vie</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🖌️</div>
+          <h3 data-i18n="services.paint.title">Peinture Intérieure</h3>
+          <p data-i18n="services.paint.desc">Peinture murale, plafonds, boiseries – finitions impeccables avec des matériaux de qualité.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">✨</div>
+          <h3 data-i18n="services.deco.title">Décoration Intérieure</h3>
+          <p data-i18n="services.deco.desc">Conseils en décoration, choix des couleurs et ambiances pour un résultat harmonieux.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏠</div>
+          <h3 data-i18n="services.renovation.title">Rénovation</h3>
+          <p data-i18n="services.renovation.desc">Rénovation complète de pièces – salon, chambre, cuisine, salle de bain.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🎨</div>
+          <h3 data-i18n="services.effects.title">Effets Décoratifs</h3>
+          <p data-i18n="services.effects.desc">Béton ciré, stucco, enduits décoratifs et autres effets tendance pour un look unique.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🛡️</div>
+          <h3 data-i18n="services.prep.title">Préparation des Surfaces</h3>
+          <p data-i18n="services.prep.desc">Rebouchage, ponçage, sous-couche – une préparation soignée pour une durabilité maximale.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💡</div>
+          <h3 data-i18n="services.consult.title">Conseil Couleurs</h3>
+          <p data-i18n="services.consult.desc">Je vous accompagne dans le choix des couleurs pour créer l'atmosphère qui vous correspond.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag" data-i18n="portfolio.tag">Mon travail</p>
+        <h2 data-i18n="portfolio.title">Réalisations</h2>
+        <p class="section-sub" data-i18n="portfolio.sub">Quelques projets récents réalisés avec passion</p>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-item" style="--bg: linear-gradient(135deg, #d4a574, #c17f47)">
+          <div class="portfolio-overlay">
+            <h4 data-i18n="portfolio.item1">Salon Moderne</h4>
+            <p data-i18n="portfolio.item1.loc">Casablanca</p>
+          </div>
+        </div>
+        <div class="portfolio-item" style="--bg: linear-gradient(135deg, #7fb5c4, #4a8fa3)">
+          <div class="portfolio-overlay">
+            <h4 data-i18n="portfolio.item2">Chambre Parentale</h4>
+            <p data-i18n="portfolio.item2.loc">Rabat</p>
+          </div>
+        </div>
+        <div class="portfolio-item" style="--bg: linear-gradient(135deg, #a8c5a0, #6a9e62)">
+          <div class="portfolio-overlay">
+            <h4 data-i18n="portfolio.item3">Cuisine Contemporaine</h4>
+            <p data-i18n="portfolio.item3.loc">Marrakech</p>
+          </div>
+        </div>
+        <div class="portfolio-item" style="--bg: linear-gradient(135deg, #c4a7c8, #9b6ca3)">
+          <div class="portfolio-overlay">
+            <h4 data-i18n="portfolio.item4">Béton Ciré</h4>
+            <p data-i18n="portfolio.item4.loc">Tanger</p>
+          </div>
+        </div>
+        <div class="portfolio-item" style="--bg: linear-gradient(135deg, #f0c986, #e8a832)">
+          <div class="portfolio-overlay">
+            <h4 data-i18n="portfolio.item5">Effet Stucco</h4>
+            <p data-i18n="portfolio.item5.loc">Fès</p>
+          </div>
+        </div>
+        <div class="portfolio-item" style="--bg: linear-gradient(135deg, #f0a0a0, #d95f5f)">
+          <div class="portfolio-overlay">
+            <h4 data-i18n="portfolio.item6">Bureau Professionnel</h4>
+            <p data-i18n="portfolio.item6.loc">Casablanca</p>
+          </div>
+        </div>
+      </div>
+      <p class="portfolio-note" data-i18n="portfolio.note">📸 Ajoutez vos propres photos pour remplacer ces aperçus</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about-inner">
+      <div class="about-visual">
+        <div class="about-badge">
+          <span class="badge-num">+10</span>
+          <span class="badge-text" data-i18n="about.badge">ans d'expérience</span>
+        </div>
+        <div class="about-img-placeholder">
+          <div class="paint-brush">🖌️</div>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="section-tag" data-i18n="about.tag">Qui suis-je ?</p>
+        <h2 data-i18n="about.title">Ibrahim, Artisan Peintre</h2>
+        <p data-i18n="about.p1">Passionné par la décoration et la transformation des espaces, je mets mon savoir-faire au service de vos projets depuis plus de 10 ans.</p>
+        <p data-i18n="about.p2">Chaque chantier est unique. Je travaille avec soin, précision et créativité pour vous livrer un résultat qui dépasse vos attentes.</p>
+        <ul class="about-list">
+          <li data-i18n="about.li1">✅ Matériaux de qualité supérieure</li>
+          <li data-i18n="about.li2">✅ Devis gratuit et sans engagement</li>
+          <li data-i18n="about.li3">✅ Travail soigné et ponctuel</li>
+          <li data-i18n="about.li4">✅ Tarifs compétitifs</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary" data-i18n="about.cta">Travailler avec moi</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag" data-i18n="testi.tag">Avis clients</p>
+        <h2 data-i18n="testi.title">Ce qu'ils disent</h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <p class="testi-stars">⭐⭐⭐⭐⭐</p>
+          <p class="testi-text" data-i18n="testi.1.text">"Travail exceptionnel, Ibrahim a transformé notre salon. Très professionnel et ponctuel."</p>
+          <p class="testi-name" data-i18n="testi.1.name">— Fatima, Casablanca</p>
+        </div>
+        <div class="testi-card">
+          <p class="testi-stars">⭐⭐⭐⭐⭐</p>
+          <p class="testi-text" data-i18n="testi.2.text">"Excellent travail de décoration. Je recommande vivement !"</p>
+          <p class="testi-name" data-i18n="testi.2.name">— Karim, Rabat</p>
+        </div>
+        <div class="testi-card">
+          <p class="testi-stars">⭐⭐⭐⭐⭐</p>
+          <p class="testi-text" data-i18n="testi.3.text">"Ibrahim a su donner vie à nos idées. Résultat magnifique et prix raisonnable."</p>
+          <p class="testi-name" data-i18n="testi.3.name">— Nadia, Marrakech</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-info">
+        <p class="section-tag" data-i18n="contact.tag">Parlons de votre projet</p>
+        <h2 data-i18n="contact.title">Contactez-moi</h2>
+        <p data-i18n="contact.sub">Devis gratuit sous 24h. N'hésitez pas à me décrire votre projet !</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <span class="ci-icon">📞</span>
+            <div>
+              <strong data-i18n="contact.phone">Téléphone / WhatsApp</strong>
+              <a href="tel:+212600000000">+212 6XX XXX XXX</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">📧</span>
+            <div>
+              <strong data-i18n="contact.email">Email</strong>
+              <a href="mailto:contact@decordary.com">contact@decordary.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">📍</span>
+            <div>
+              <strong data-i18n="contact.location">Zone d'intervention</strong>
+              <span data-i18n="contact.location.val">Maroc (toutes villes)</span>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-btn whatsapp" data-i18n="contact.whatsapp">💬 WhatsApp</a>
+          <a href="#" class="social-btn insta">📸 Instagram</a>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label data-i18n="form.name">Votre nom</label>
+          <input type="text" placeholder="Ibrahim..." required />
+        </div>
+        <div class="form-group">
+          <label data-i18n="form.phone">Téléphone</label>
+          <input type="tel" placeholder="+212..." required />
+        </div>
+        <div class="form-group">
+          <label data-i18n="form.city">Ville</label>
+          <input type="text" placeholder="Casablanca..." required />
+        </div>
+        <div class="form-group">
+          <label data-i18n="form.service">Service souhaité</label>
+          <select required>
+            <option value="" data-i18n="form.service.placeholder">Choisir...</option>
+            <option data-i18n="form.service.paint">Peinture intérieure</option>
+            <option data-i18n="form.service.deco">Décoration intérieure</option>
+            <option data-i18n="form.service.renov">Rénovation complète</option>
+            <option data-i18n="form.service.effects">Effets décoratifs</option>
+            <option data-i18n="form.service.other">Autre</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label data-i18n="form.message">Décrivez votre projet</label>
+          <textarea rows="4" placeholder="..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full" data-i18n="form.submit">Envoyer ma demande</button>
+        <p class="form-success" id="form-success" data-i18n="form.success">✅ Message envoyé ! Je vous réponds sous 24h.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo logo-footer">
+        <span class="logo-d">D</span>ecordary
+      </a>
+      <p data-i18n="footer.copy">© 2026 Decordary – Ibrahim. Tous droits réservés.</p>
+      <div class="footer-links">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#portfolio" data-i18n="nav.portfolio">Réalisations</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
